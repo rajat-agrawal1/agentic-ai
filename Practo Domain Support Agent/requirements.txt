@@ -1,0 +1,25 @@
+# Part 1 - Dataset Design & RAG Core
+sentence-transformers
+chromadb
+numpy
+pydantic
+langchain-text-splitters
+
+# Part 2 - CrewAI Orchestration, Tools, Memory & Guardrails
+crewai
+langchain
+langchain-core
+
+# Part 3 - Evaluation, Observability & FastAPI Deployment
+fastapi
+uvicorn[standard]
+websockets
+httpx
+
+# Part 4 - Resilience & Governance
+autogen-agentchat
+autogen-core
+
+# Autogen ships protobuf gencode >=6.33.5; a runtime below it fails at CrewAI/ChromaDB import. 
+# Verified working with protobuf 7.36.1 + chromadb 1.1.1 + crewai 1.15.21.
+protobuf>=6.33.5
